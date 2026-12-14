@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Your Name]
+# 👋 Hi, I'm Nishana
 
 ### 💻 Full Stack Developer | React.js | TypeScript | Node.js
 
